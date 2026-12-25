@@ -263,6 +263,8 @@ export default {
     settings_server_link_one_descr: 'Indica el enlace principal al script de TorrServer',
     settings_server_link_two: 'Enlace adicional',
     settings_server_link_two_descr: 'Indica un enlace adicional al script de TorrServer',
+    settings_server_other: 'Otro servidor de torrents',
+    settings_server_other_descr: 'Dirección de un servidor de torrents que funciona mediante un plugin. Sus vídeos se consideran torrents',
     settings_server_additionally: 'Adicional',
     settings_server_client: 'Cliente integrado',
     settings_server_client_descr: 'Usar el cliente JS de TorrServer integrado; si no, se abre el del sistema.',
@@ -1123,6 +1125,11 @@ export default {
     card_history_descr: 'Consulta el menú (Historial)',
 
     keyboard_listen: 'Habla, te escucho...',
+    keyboard_voice: 'Voz',
+    keyboard_space: 'Espacio',
+    keyboard_erase: 'Borrar',
+    keyboard_find: 'Buscar',
+    search_recent: 'Búsquedas recientes',
     keyboard_nomic: 'Sin acceso al micrófono',
 
     notice_new_quality: 'Nueva calidad disponible',
@@ -1136,6 +1143,9 @@ export default {
     notice_socket_reply: 'Respondió a tu comentario sobre «{title}»',
     notice_friend_recommend: 'Recomendación de un amigo',
     notice_friend_recommend_text: 'Recomienda verla',
+    notice_person_movie: 'Nueva película',
+    notice_person_movie_text: 'Estás suscrito a los avisos de nuevas películas',
+    subscribe_person_success: 'Suscripción activada. Te avisaremos cuando se estrene una nueva película',
     watch_history_all: 'Todo',
     watch_history_of_total: '{watched} de {total} {episodes}',
     watch_history_episodes: 'episodio|episodios',
@@ -1418,6 +1428,8 @@ export default {
     pincode_use_toggle: 'Mantén pulsado el botón OK para cambiar la distribución.',
 
     storage_quota_exceeded: 'Se superó la cuota de almacenamiento. Borra la caché e inténtalo de nuevo.',
+    storage_key: 'Clave',
+    storage_value: 'Valor',
 
     ai_search_start_typing: 'Pregunta al asistente de IA qué películas quieres encontrar. Por ejemplo: "Películas sobre el espacio"',
     ai_search_limit: 'Se superó el límite de solicitudes. Inténtalo más tarde. Con una suscripción a CUB Premium los límites aumentan y no tendrás que esperar.',
